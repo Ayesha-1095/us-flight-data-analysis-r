@@ -36,10 +36,25 @@ us-flight-data-analysis-r/
 **Questions:** How did flight numbers change, which airports are busiest, what causes delays, and does distance predict air time?
 
 **Key findings**
-- Flights dropped about **37% in 2020** (757,673 to 479,350) because of COVID-19, and had not returned to 2019 levels by 2022.
+- Flights dropped about **37% in 2020** (757,673 to 479,350), which fits the COVID-19 travel restrictions, and had not returned to 2019 levels by 2022.
 - **Southwest Airlines** operated the most flights (576,470). **Atlanta (ATL)** was the busiest airport, averaging 180 flights per day.
 - **Carrier delays** were the most common cause (296,951 delays), but **weather delays were the longest** on average (67.7 minutes).
 - Distance and air time are very strongly related (correlation 0.984). The fitted model is: air time = 17.91 + 0.1164 × distance, with R² = 0.968.
+
+**LinkedIn summary:** [5 years, 3 million flights, 4 findings (visual summary of Part 2)](https://www.linkedin.com/feed/update/urn:li:activity:7533810645075632128/)
+
+<table>
+  <tr>
+    <td><img src="images/part2-slide2-covid.png" alt="Cover slide: What I Found in 3,000,000 Flights" width="280"></td>
+    <td><img src="images/part2-covid.png" alt="COVID-19 crashed air travel" width="280"></td>
+    <td><img src="images/part2-slide3-southwest.png" alt="Southwest dominated the skies" width="280"></td>
+  </tr>
+  <tr>
+    <td><img src="images/part2-slide4-weather.png" alt="Weather delays hit the hardest" width="280"></td>
+    <td><img src="images/part2-slide5-distance.png" alt="Distance predicts air time" width="280"></td>
+    <td></td>
+  </tr>
+</table>
 
 ## A note on the numbers
 
